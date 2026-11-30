@@ -9,18 +9,17 @@ A toolkit for Gumroad sellers: connect your store and see your sales, manage dis
 ## Features
 
 - 📊 **Sales dashboard**: revenue, orders, average order value, refunds, revenue per day and best sellers
-- - 🏷️ **Discount codes**: create and manage them in one place
-  - - ⬇️ **Sales export** for your own analysis
-    - - ✍️ **AI listing writer** for product descriptions
-      - - 📱 **Installable web app (PWA)**
-       
-        - ![AI listing writer](screenshots/wide-2-ai-listing-writer.webp)
-       
-        - ## Built with
-       
-        - JavaScript, HTML and CSS · Gumroad API · service worker · hosted on GitHub Pages
-       
-        - ---
+- 🏷️ **Discount codes**: create and manage them in one place
+- ⬇️ **Sales export** for your own analysis
+- ✍️ **AI listing writer** for product descriptions
+- 📱 **Installable web app (PWA)**
 
-        Part of [Eksoch Analytics](https://github.com/anayamanik34-art): free, privacy-first tools for small businesses. Not affiliated with Gumroad.
-        
+![AI listing writer](screenshots/wide-2-ai-listing-writer.webp)
+
+## Built with
+
+JavaScript, HTML and CSS · Gumroad API · service worker · hosted on GitHub Pages
+
+---
+
+Part of [Eksoch Analytics](https://github.com/anayamanik34-art): free, privacy-first tools for small businesses. Not affiliated with Gumroad.
