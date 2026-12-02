@@ -31,3 +31,7 @@ See the [sales dashboard](screenshots/wide-1-dashboard.webp) and [AI listing wri
 ## Business value
 
 Bringing sales monitoring, discount management, exports, and listing support together can reduce context switching for independent sellers and make routine store reviews easier.
+
+## Use the app
+
+Open the live app above. The app can be installed as a PWA from a supported browser; connect a Gumroad store to use account-specific sales features.
