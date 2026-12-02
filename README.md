@@ -23,3 +23,11 @@ JavaScript, HTML and CSS · Gumroad API · service worker · hosted on GitHub Pa
 ---
 
 Part of [Eksoch Analytics](https://github.com/anayamanik34-art): free, privacy-first tools for small businesses. Not affiliated with Gumroad.
+
+## Screenshots
+
+See the [sales dashboard](screenshots/wide-1-dashboard.webp) and [AI listing writer](screenshots/wide-2-ai-listing-writer.webp).
+
+## Business value
+
+Bringing sales monitoring, discount management, exports, and listing support together can reduce context switching for independent sellers and make routine store reviews easier.
